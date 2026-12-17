@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
+  "scripts": { "typecheck": "tsc --noEmit --incremental false",
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "next lint"
+    "check": "npm run typecheck"
   },
   "keywords": [],
   "author": "",
@@ -33,3 +33,4 @@
     "typescript": "^5.9.3"
   }
 }
+
